@@ -81,4 +81,7 @@ python -m app.chat_cli --backend datapizza
 
 ## Licenza
 
-Da definire.
+[GNU AGPL-3.0](LICENSE). Open source con **copyleft forte**: chiunque usi o modifichi il progetto —
+**anche un'azienda, anche offrendolo come servizio di rete/cloud** — deve rendere disponibile il
+codice sorgente completo con la stessa licenza. Non è consentito integrarlo in prodotti proprietari
+chiusi; per usi diversi serve un accordo separato con l'autore.
