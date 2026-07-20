@@ -1,0 +1,17 @@
+# Deploy locale dell'orchestrator. L'LLM gira su Colab (vedi llm_colab/) e si raggiunge
+# via LLM_BASE_URL nel .env. STT/TTS girano dentro l'orchestrator (audio fuori dal tunnel).
+services:
+  orchestrator:
+    build:
+      context: ../orchestrator
+      dockerfile: Dockerfile        # da aggiungere quando il runtime è completo
+    env_file:
+      - .env
+    ports:
+      - "${PORT:-8080}:8080"
+    volumes:
+      - voiceagent_data:/app/data    # SQLite della Long Session
+    restart: unless-stopped
+
+volumes:
+  voiceagent_data:

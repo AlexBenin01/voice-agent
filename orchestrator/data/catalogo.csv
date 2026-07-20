@@ -1,0 +1,15 @@
+nome,categoria,prezzo_eur,unita,quantita,disponibilita,coltivazione,sinonimi
+melo,albero da frutto,19.90,vaso,10,In vaso tutto l'anno; a radice nuda da novembre a marzo,"Posizione soleggiata, terreno fresco e profondo. Irrigazioni regolari il primo anno; potatura di formazione in inverno.",meli
+pero,albero da frutto,19.90,vaso,7,In vaso; a radice nuda da novembre a marzo,"Sole pieno e terreno ben drenato. Innaffia con regolarità nei primi anni; concima in primavera.",peri
+pesco,albero da frutto,21.90,vaso,3,In vaso; a radice nuda da novembre a febbraio,"Pieno sole e riparo dal vento. Terreno drenato; potatura annuale e attenzione alla bolla del pesco in primavera.",peschi
+ulivo,albero da frutto,24.90,vaso,8,In vaso tutto l'anno,"Pieno sole e terreno ben drenato. Annaffia con moderazione lasciando asciugare il terreno tra un'irrigazione e l'altra: teme i ristagni d'acqua.",olivo;olivi;olive
+limone,pianta da frutto,22.90,vaso,5,In vaso tutto l'anno; da riparare dal freddo in inverno,"Molta luce e riparo dal gelo in inverno. Terriccio ben drenato, irrigazioni regolari ma senza ristagni; concime per agrumi in stagione.",limoni
+fico,albero da frutto,18.90,vaso,6,In vaso; messa a dimora ideale in autunno o primavera,"Molto rustico: pieno sole e terreno anche povero ma drenato. Poca acqua una volta radicato.",fichi
+mirtillo,pianta da bacche,9.90,vaso,12,In vaso; messa a dimora migliore in autunno o inizio primavera,"Vuole terreno acido (pH 4,5-5,5), sole o mezz'ombra. Mantieni il terreno umido ma non zuppo; pacciama alla base.",mirtilli
+lampone,pianta da bacche,8.90,vaso,9,In vaso da settembre a maggio,"Sole o mezz'ombra e terreno soffice e drenato. Palina di sostegno per i tralci; potatura dei rami esauriti a fine stagione.",lamponi
+mora,pianta da bacche,8.90,vaso,4,In vaso da settembre a maggio,"Sole o mezz'ombra e terreno drenato. Serve un sostegno per i tralci; pota i rami che hanno già fruttificato.",more
+ribes,pianta da bacche,9.90,vaso,0,In vaso da ottobre ad aprile,"Mezz'ombra e terreno fresco e ricco. Mantieni umido d'estate; potatura leggera a fine inverno.",
+fragola,pianta da bacche,2.90,piantina,40,Piantine da settembre ad aprile,"Pieno sole e terreno ricco e drenato. Irrigazioni frequenti ma leggere; evita di bagnare i frutti.",fragole
+pomodoro,orto,1.90,piantina,60,Piantine da orto da marzo a giugno,"Pieno sole e terreno ricco. Irrigazioni regolari alla base senza bagnare le foglie; tutore e cimatura.",pomodori
+zucchina,orto,1.90,piantina,45,Piantine da orto da aprile a giugno,"Pieno sole e terreno ricco di sostanza organica. Molta acqua alla base; raccogli i frutti giovani.",zucchine
+insalata,orto,1.50,piantina,50,Piantine da orto da marzo a settembre,"Sole o mezz'ombra e terreno fresco. Irrigazioni frequenti e leggere; raccolta scalare.",insalate;lattuga

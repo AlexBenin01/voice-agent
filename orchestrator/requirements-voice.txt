@@ -1,0 +1,19 @@
+# Dipendenze del layer voce (Pipecat, CPU). Installa in un venv:
+#   pip install -r requirements-voice.txt
+#
+# Se qualche "extra" non esiste con questo nome nella versione di pipecat installata,
+# controlla:  pip show pipecat-ai  e la doc  https://docs.pipecat.ai
+# runner -> frontend browser prebuilt (pipecat-ai-prebuilt) + fastapi/uvicorn
+# kokoro -> installa kokoro-onnx (il modulo si importa come kokoro_onnx)
+# rnnoise -> soppressione rumore a monte (pyrnnoise), filtro audio_in del transport
+# local-smart-turn -> endpointing semantico Smart-Turn v3 locale (onnxruntime + soxr).
+#   NB: e' la stop-strategy di DEFAULT di Pipecat 1.4; lo dichiariamo esplicito cosi' l'extra
+#   e' installato in modo deterministico e non dipende da onnxruntime tirato da altri pacchetti.
+pipecat-ai[webrtc,silero,whisper,openai,kokoro,runner,rnnoise,local-smart-turn]
+python-dotenv
+loguru
+fastapi
+
+# Cervello DataPizza (necessario solo se AGENT_BACKEND=datapizza)
+datapizza-ai
+datapizza-ai-clients-openai-like

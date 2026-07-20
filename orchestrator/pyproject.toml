@@ -1,0 +1,19 @@
+[project]
+name = "voiceagent-orchestrator"
+version = "0.1.0"
+description = "Orchestratore voce realtime (Pipecat) + cervello DataPizza per VoiceAgent"
+requires-python = ">=3.10,<3.13"
+
+# Dipendenze runtime del layer voce. NON installate dalla CI core (lint/test usano solo
+# i moduli leggeri: config, memoria, context assembler).
+dependencies = [
+  "pipecat-ai",                        # orchestrazione voce: VAD, turn-taking, barge-in
+  "datapizza-ai",                      # cervello: Agent + tools + memoria
+  "datapizza-ai-clients-openai-like",  # client per endpoint OpenAI-compatible (vLLM)
+  "faster-whisper",                    # STT locale (CTranslate2), multilingua IT+EN
+  "piper-tts",                         # TTS locale (CPU), voci IT/EN
+  "python-dotenv",                     # caricamento .env
+]
+
+[project.optional-dependencies]
+dev = ["ruff>=0.6", "pytest>=8"]

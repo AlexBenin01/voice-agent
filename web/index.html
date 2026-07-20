@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VoiceAgent — Demo</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 4rem auto; padding: 0 1rem; }
+    h1 { font-size: 1.4rem; }
+    button { font-size: 1rem; padding: .7rem 1.2rem; border-radius: 8px; cursor: pointer; }
+    #status { margin-top: 1rem; color: #555; }
+    .note { background: #f5f5f5; border-radius: 8px; padding: 1rem; margin-top: 2rem; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <h1>VoiceAgent — Demo vocale</h1>
+  <p>Client browser minimale (microfono/altoparlante). Si collega all'orchestrator (Pipecat).</p>
+
+  <button id="talk">🎙️ Parla con l'agente</button>
+  <p id="status">Stato: inattivo</p>
+
+  <div class="note">
+    <strong>Scaffolding.</strong> Il trasporto realtime (WebRTC/WebSocket) verso
+    l'orchestrator è da implementare (vedi <code>orchestrator/app/transports/web.py</code>).
+    Questa pagina è il punto di partenza del client: cattura del microfono e riproduzione
+    audio, con barge-in gestito lato pipeline.
+  </div>
+
+  <script>
+    // Stub: l'integrazione realtime col transport Pipecat va aggiunta qui.
+    const btn = document.getElementById("talk");
+    const status = document.getElementById("status");
+    btn.addEventListener("click", async () => {
+      status.textContent = "Stato: richiesta accesso al microfono…";
+      try {
+        await navigator.mediaDevices.getUserMedia({ audio: true });
+        status.textContent = "Stato: microfono pronto. (Transport non ancora collegato.)";
+      } catch (err) {
+        status.textContent = "Stato: accesso al microfono negato (" + err.name + ").";
+      }
+    });
+  </script>
+</body>
+</html>

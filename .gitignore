@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+*.local
+*.bak
+
+# Data / runtime — il catalogo prodotti (data/catalogo.csv) È versionato; DB e log no.
+*.sqlite
+*.sqlite3
+*.db
+logs/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Models / audio / video artifacts
+*.gguf
+*.onnx
+*.wav
+*.mp3
+*.mp4
+models/
